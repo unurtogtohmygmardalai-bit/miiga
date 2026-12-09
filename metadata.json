@@ -1,0 +1,8 @@
+{
+  "name": "Remix Мэдлэг Төв — Сургалтын Удирдлагын Систем",
+  "description": "Сургалт, хичээлийн сэдэв, багш, суралцагч болон бүртгэл элсэлтийг удирдах орчин үеийн систем.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
